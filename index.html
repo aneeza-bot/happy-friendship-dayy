@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Friendship Day, Ushwa</title>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="welcome-screen" id="welcome">
+    <h1> 🧡Happy Friendship Day Ushii🧡</h1>
+    <button onclick="startWebsite()">Enter</button>
+  </div>
+
+  <div class="main-content" id="main" style="display:none;">
+    <audio autoplay loop>
+      <source src="tere-jaisa-yaar-kahan.mp3" type="audio/mp3">
+      Your browser does not support the audio element.
+    </audio>
+
+    <h2 class="section-heading">💗Our Most Vanurable Memories💗</h2>
+    <div class="memories">
+      <div class="memory">
+        <img src="bike-ghibli.png" alt="Bike ride memory"/>
+        <div class="caption">Riding together – Ushwa driving, me riding beside her 💨</div>
+      </div>
+      <div class="memory">
+        <img src="classroom-ghibli.png" alt="Classroom memory"/>
+        <div class="caption">Backbenchers for life – laughing while class is going on 📚</div>
+      </div>
+      <div class="memory">
+        <img src="cooking-ghibli.png" alt="Cooking memory"/>
+        <div class="caption">Cooking our mess together – but it tasted like love 🥘</div>
+      </div>
+    </div>
+
+    <h2 class="section-heading">💌 A Letter To You</h2>
+    <div class="letter">
+      <p>Dear Ushwa,</p>
+      <p>Happy Friendship Day! 🌼<br>
+      Having you in my life is one of the most beautiful blessings I could ask for.<br>
+      Your laughter, our memories, your calmness in chaos...everything about you brings peace.<br>
+      From the rides to the giggles in the classroom to our kitchen disasters, I cherish it all. ❤️</p>
+      <p>Thank you for being my constant, my sangi, my best friend.<br>
+      I'm truly grateful to walk this life with you beside me. 🫂</p>
+      <p>— Yours always💗, <br> Your wifey💅🏻</p>
+    </div>
+
+    <h2 class="section-heading">🎁 Your Gift</h2>
+    <div class="gift-container" onclick="openGift()">
+      <img src="gift-box.png" alt="Gift box" class="gift-box" id="giftBox">
+      <img src="flower-bouquet.png" alt="Bouquet" class="bouquet" id="bouquet">
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
